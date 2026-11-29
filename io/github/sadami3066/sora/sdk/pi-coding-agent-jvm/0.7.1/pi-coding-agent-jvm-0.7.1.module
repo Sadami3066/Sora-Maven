@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pi-coding-agent/0.7.1/pi-coding-agent-0.7.1.module",
+    "group": "io.github.sadami3066.sora.sdk",
+    "module": "pi-coding-agent",
+    "version": "0.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-agent",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-mcp",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-coding-agent-jvm-0.7.1.jar",
+          "url": "pi-coding-agent-jvm-0.7.1.jar",
+          "size": 1232183,
+          "sha512": "dd3d8def80a730ba9a5ea2e2baff6082b91de1383a76b8168636f5581f2f25d04a45cb707d9b50ca54bf886ac18ee250ec80adc1cab5bf79da07f68f20ea0dd9",
+          "sha256": "a9ec07b8be2f6f42bf3d011e6c8250db48e43c8506f9b207c547eba067bacfbc",
+          "sha1": "c8c89b2311639770e9a451a4b262f0cfa749cee4",
+          "md5": "8a2289ba5f11a7e68396d2f8d0832982"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-agent",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-mcp",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-coding-agent-jvm-0.7.1.jar",
+          "url": "pi-coding-agent-jvm-0.7.1.jar",
+          "size": 1232183,
+          "sha512": "dd3d8def80a730ba9a5ea2e2baff6082b91de1383a76b8168636f5581f2f25d04a45cb707d9b50ca54bf886ac18ee250ec80adc1cab5bf79da07f68f20ea0dd9",
+          "sha256": "a9ec07b8be2f6f42bf3d011e6c8250db48e43c8506f9b207c547eba067bacfbc",
+          "sha1": "c8c89b2311639770e9a451a4b262f0cfa749cee4",
+          "md5": "8a2289ba5f11a7e68396d2f8d0832982"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "pi-coding-agent-jvm-0.7.1-sources.jar",
+          "url": "pi-coding-agent-jvm-0.7.1-sources.jar",
+          "size": 150547,
+          "sha512": "eb026850cd33f30802cda7e84f97c9c9206f1aafe636e1ceaca310f1c68a110af98231635e636afa974713899997c6cc417d10bb77e8ee6beeee20a73969804b",
+          "sha256": "dc72cf8deeba5102f4ca0f44188d35825870279eeff4274558f9adbb9d2f4ebf",
+          "sha1": "c809f3ba255214fcf7d31a4505125bf2caaab189",
+          "md5": "2e45cfc1b083ded2bb28e3a3480add2b"
+        }
+      ]
+    }
+  ]
+}

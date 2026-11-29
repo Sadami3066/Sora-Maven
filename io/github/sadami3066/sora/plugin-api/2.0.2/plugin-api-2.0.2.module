@@ -1,0 +1,182 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.sadami3066.sora",
+    "module": "plugin-api",
+    "version": "2.0.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.03.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "io.github.sadami3066.sora",
+          "module": "design",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "plugin-api-2.0.2.aar",
+          "url": "plugin-api-2.0.2.aar",
+          "size": 478432,
+          "sha512": "663afe67a29b3b174db02f55640b320114e33417074ca97f8463ac272d91ca7426ebee1b4c6050bc44e185cd669de38cfe4a4cd3cb825e1cb526cb45fb791f95",
+          "sha256": "c87c87d1b1d2789c39946124725faafb721e5bc9408e2b568f09177c30bf73be",
+          "sha1": "3e7728f79e8e0676bd851a707cec34b8494f367a",
+          "md5": "8d01ee563cb0289f40bb3fd3ff7d665d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.03.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "io.github.sadami3066.sora",
+          "module": "design",
+          "version": {
+            "requires": "1.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "plugin-api-2.0.2.aar",
+          "url": "plugin-api-2.0.2.aar",
+          "size": 478432,
+          "sha512": "663afe67a29b3b174db02f55640b320114e33417074ca97f8463ac272d91ca7426ebee1b4c6050bc44e185cd669de38cfe4a4cd3cb825e1cb526cb45fb791f95",
+          "sha256": "c87c87d1b1d2789c39946124725faafb721e5bc9408e2b568f09177c30bf73be",
+          "sha1": "3e7728f79e8e0676bd851a707cec34b8494f367a",
+          "md5": "8d01ee563cb0289f40bb3fd3ff7d665d"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "plugin-api-2.0.2-sources.jar",
+          "url": "plugin-api-2.0.2-sources.jar",
+          "size": 26983,
+          "sha512": "66d1c99ba0767fd095b79eb3138de0659615984b0da237abbb934aefcf90b612506baae149ab19e2693bc3c3063c15593c41e8c6feecc58ee8e749d4f609df2c",
+          "sha256": "f4ffd196022f927d876ef296f59788affbaf942fe7ec6ca3b24e48225e184e9d",
+          "sha1": "ded221edde04d0bee714046322b363b754d02b88",
+          "md5": "60b5618953f362e802f24cdb264f5731"
+        }
+      ]
+    }
+  ]
+}

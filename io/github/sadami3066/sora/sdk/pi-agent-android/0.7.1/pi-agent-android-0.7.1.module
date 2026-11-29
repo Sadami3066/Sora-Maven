@@ -1,0 +1,116 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pi-agent/0.7.1/pi-agent-0.7.1.module",
+    "group": "io.github.sadami3066.sora.sdk",
+    "module": "pi-agent",
+    "version": "0.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-ai",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-agent.aar",
+          "url": "pi-agent-android-0.7.1.aar",
+          "size": 231443,
+          "sha512": "18c8d6e81440e282b0c4fccb2018bb7324c44be2d55792d7cd98f8c6e52efb9b7c54431b2368e06717c676b3c580a8dfd34bbab43e23355b0ce04c235633be70",
+          "sha256": "5035229ee64ddf462f51a1277e299a1927a189566ab93fb3cd4383212889a7fe",
+          "sha1": "72f459abcdad63d8b9181a92db5baf6854c1fd1b",
+          "md5": "7cf52132a37d9aaa331cbe440c460dbc"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-ai",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-agent.aar",
+          "url": "pi-agent-android-0.7.1.aar",
+          "size": 231443,
+          "sha512": "18c8d6e81440e282b0c4fccb2018bb7324c44be2d55792d7cd98f8c6e52efb9b7c54431b2368e06717c676b3c580a8dfd34bbab43e23355b0ce04c235633be70",
+          "sha256": "5035229ee64ddf462f51a1277e299a1927a189566ab93fb3cd4383212889a7fe",
+          "sha1": "72f459abcdad63d8b9181a92db5baf6854c1fd1b",
+          "md5": "7cf52132a37d9aaa331cbe440c460dbc"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "pi-agent-android-0.7.1-sources.jar",
+          "url": "pi-agent-android-0.7.1-sources.jar",
+          "size": 19138,
+          "sha512": "7c05b10052185148e1761ab21088b81ab447e5fc8d4b9304399bdc8275f38697d9518853b095cccfbcb404faec93e42daa63f21a7b24f8930c352cd7864c3c46",
+          "sha256": "c8753bfee2e91aa6b4618920327cb5433de392add5f4732fb59df2db7d1e9faa",
+          "sha1": "1285daf948d6997cd7627ac59095d73fe2d8c3d4",
+          "md5": "a907bfe3faedf05c153c1895057b55d3"
+        }
+      ]
+    }
+  ]
+}

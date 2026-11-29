@@ -1,0 +1,152 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.sadami3066.sora",
+    "module": "design",
+    "version": "1.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.03.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.animation",
+          "module": "animation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "design-1.1.0.aar",
+          "url": "design-1.1.0.aar",
+          "size": 2115589,
+          "sha512": "ad7221ec5747048431b960b005eb1a57a48c6c03987a10c36ea12b70eceff2dab5b565c183bf539ed7f0c5d38ab47f116b5782d7420f9b7fb0eb7714ba13fd97",
+          "sha256": "32e6e5cfd02978eb1165bb199baca974c3febdc8b9fd699e801d2e240dd8da71",
+          "sha1": "c1005a5ff4e1c3656ae29c95e6974401f4360b8b",
+          "md5": "946640e2b54a57092b65d4fe8e2ad899"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui-tooling-preview"
+        },
+        {
+          "group": "androidx.compose",
+          "module": "compose-bom",
+          "version": {
+            "requires": "2026.03.00"
+          },
+          "attributes": {
+            "org.gradle.category": "platform"
+          }
+        },
+        {
+          "group": "androidx.compose.ui",
+          "module": "ui"
+        },
+        {
+          "group": "androidx.compose.foundation",
+          "module": "foundation"
+        },
+        {
+          "group": "androidx.compose.animation",
+          "module": "animation"
+        },
+        {
+          "group": "androidx.compose.material3",
+          "module": "material3"
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "design-1.1.0.aar",
+          "url": "design-1.1.0.aar",
+          "size": 2115589,
+          "sha512": "ad7221ec5747048431b960b005eb1a57a48c6c03987a10c36ea12b70eceff2dab5b565c183bf539ed7f0c5d38ab47f116b5782d7420f9b7fb0eb7714ba13fd97",
+          "sha256": "32e6e5cfd02978eb1165bb199baca974c3febdc8b9fd699e801d2e240dd8da71",
+          "sha1": "c1005a5ff4e1c3656ae29c95e6974401f4360b8b",
+          "md5": "946640e2b54a57092b65d4fe8e2ad899"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseSourcePublication",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.usage": "java-runtime"
+      },
+      "files": [
+        {
+          "name": "design-1.1.0-sources.jar",
+          "url": "design-1.1.0-sources.jar",
+          "size": 95356,
+          "sha512": "4b4511e9528a5370919350615fd9c64eb680cb977bae69a5f616841729f0df9a01ade3a694ca0dca99eaa78130ee51703bcbeb1fdcd5d117f240fbdd9191b053",
+          "sha256": "846660004377433f8144167983dd6ae018b93b04b1847ead6c97808914027aff",
+          "sha1": "b4ba239b053702a4c3f96ddcbeb169f89a9ae86c",
+          "md5": "77d0e4457715203a139383ce26e4eb1a"
+        }
+      ]
+    }
+  ]
+}

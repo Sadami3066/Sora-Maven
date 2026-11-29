@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pi-ai/0.7.1/pi-ai-0.7.1.module",
+    "group": "io.github.sadami3066.sora.sdk",
+    "module": "pi-ai",
+    "version": "0.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-ai-jvm-0.7.1.jar",
+          "url": "pi-ai-jvm-0.7.1.jar",
+          "size": 1852962,
+          "sha512": "4a8be707914842a74cdb7be28a73044ab130fe77966830d04d3ba7d2c943f88d8af355422e629c6a70243d5f184eac574ff958ce73fdb1fc47b10d070acc62df",
+          "sha256": "de1ed8d6e54d0db54cc45ec4cc86cda3982f3c939a99271ba0dd1c19cee0a878",
+          "sha1": "c95c55f5b740676224f9aed7a01c3967f260940e",
+          "md5": "d1152a0d16ebe336358965458444058c"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.squareup.okhttp3",
+          "module": "okhttp",
+          "version": {
+            "requires": "5.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-ai-jvm-0.7.1.jar",
+          "url": "pi-ai-jvm-0.7.1.jar",
+          "size": 1852962,
+          "sha512": "4a8be707914842a74cdb7be28a73044ab130fe77966830d04d3ba7d2c943f88d8af355422e629c6a70243d5f184eac574ff958ce73fdb1fc47b10d070acc62df",
+          "sha256": "de1ed8d6e54d0db54cc45ec4cc86cda3982f3c939a99271ba0dd1c19cee0a878",
+          "sha1": "c95c55f5b740676224f9aed7a01c3967f260940e",
+          "md5": "d1152a0d16ebe336358965458444058c"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "pi-ai-jvm-0.7.1-sources.jar",
+          "url": "pi-ai-jvm-0.7.1-sources.jar",
+          "size": 290167,
+          "sha512": "30f907577cdf9c729d23e9f69f2c2d17fd7dbb1641ba55f0ac6464a80485e342b3d5a4823a75e0afc26eb5f87f06b79786395f5cefd0056606dff4e89671f917",
+          "sha256": "05c6f4cb77336fbb88340b8e544fad73f59f720f495ed389bcd068a113f23555",
+          "sha1": "2c1835ded658f9e0fdee7d5ff00a45aa5cbf3132",
+          "md5": "e3d39250099cd43e545b0e3f75b0be64"
+        }
+      ]
+    }
+  ]
+}

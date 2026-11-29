@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../pi-coding-agent/0.7.1/pi-coding-agent-0.7.1.module",
+    "group": "io.github.sadami3066.sora.sdk",
+    "module": "pi-coding-agent",
+    "version": "0.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-agent",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-mcp",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-coding-agent.aar",
+          "url": "pi-coding-agent-android-0.7.1.aar",
+          "size": 1149150,
+          "sha512": "9390f79dafc6900c560b09e1e4fe44517583725442141243f634afce6e47d4f2fa53833d2a2e01ba11e077500f673895c5361aa03becdab1b637845d70d614d8",
+          "sha256": "e999bf3c783cf940d150ed3de99e0536448dc17941b3507a47b1823d8aadf57b",
+          "sha1": "2824d82af7ab864926a802ec5c55114fc5fbc42f",
+          "md5": "11008f6e096a21eb7d843085e5fccf16"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-agent",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-mcp",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.18.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-coding-agent.aar",
+          "url": "pi-coding-agent-android-0.7.1.aar",
+          "size": 1149150,
+          "sha512": "9390f79dafc6900c560b09e1e4fe44517583725442141243f634afce6e47d4f2fa53833d2a2e01ba11e077500f673895c5361aa03becdab1b637845d70d614d8",
+          "sha256": "e999bf3c783cf940d150ed3de99e0536448dc17941b3507a47b1823d8aadf57b",
+          "sha1": "2824d82af7ab864926a802ec5c55114fc5fbc42f",
+          "md5": "11008f6e096a21eb7d843085e5fccf16"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "pi-coding-agent-android-0.7.1-sources.jar",
+          "url": "pi-coding-agent-android-0.7.1-sources.jar",
+          "size": 150038,
+          "sha512": "470af317ca352e0d1baf2ac12f419091b4579c4e66badfe126c1fefef7b4b22d3e179d84d016453b696dbd10da1110e6422ef73ddb7ed527e4a5a2b362ebade6",
+          "sha256": "8ef4e5eb056af44251e242a4c2f0fe99afbdd89ebcaa6bf063aba408b2a276b2",
+          "sha1": "bfd3697ba9da35601ee4f41772185e3114f98b84",
+          "md5": "10caea14da6652a280ec47383b22f07f"
+        }
+      ]
+    }
+  ]
+}

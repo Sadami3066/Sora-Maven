@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.github.sadami3066.sora.sdk",
+    "module": "pi-mcp",
+    "version": "0.7.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.sadami3066.sora.sdk",
+          "module": "pi-ai",
+          "version": {
+            "requires": "0.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "pi-mcp-metadata-0.7.1.jar",
+          "url": "pi-mcp-0.7.1.jar",
+          "size": 711,
+          "sha512": "32848dfc8b80fe1c18f70daca9d3843d01874899752a5a0ab0816f27f081f0278457226dbc07f102c5b22084d4a428ada0ff5f2aef236138d266d2822c4dab5c",
+          "sha256": "37606cd23843f05c3c0918fc3e14293e04c40b1a1b800e187f37fc454dfc4414",
+          "sha1": "add82c2557b486e8d18d6805f53c34c34f41e2f3",
+          "md5": "6f3a1612ae404b645cdaecf08fde3ae4"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "pi-mcp-kotlin-0.7.1-sources.jar",
+          "url": "pi-mcp-0.7.1-sources.jar",
+          "size": 38105,
+          "sha512": "a54d014130c13c8e163aefaa8e51eced3358465edf21a0640740bc2fa5d00191de3358a924148c7e99c23ee6a3c6d8c4bc2b76e743738ce67ba22b2f2b505898",
+          "sha256": "518a501c70e98c353b41225aa5c80e8bdb9c2f894f60183ddc392a47acf1b7d7",
+          "sha1": "8102790afb54b6b1a5b51b77cdb8dc64b0f51b19",
+          "md5": "0400f5dec7d026d7651818b1bad88f74"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pi-mcp-android/0.7.1/pi-mcp-android-0.7.1.module",
+        "group": "io.github.sadami3066.sora.sdk",
+        "module": "pi-mcp-android",
+        "version": "0.7.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pi-mcp-android/0.7.1/pi-mcp-android-0.7.1.module",
+        "group": "io.github.sadami3066.sora.sdk",
+        "module": "pi-mcp-android",
+        "version": "0.7.1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../pi-mcp-android/0.7.1/pi-mcp-android-0.7.1.module",
+        "group": "io.github.sadami3066.sora.sdk",
+        "module": "pi-mcp-android",
+        "version": "0.7.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../pi-mcp-jvm/0.7.1/pi-mcp-jvm-0.7.1.module",
+        "group": "io.github.sadami3066.sora.sdk",
+        "module": "pi-mcp-jvm",
+        "version": "0.7.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../pi-mcp-jvm/0.7.1/pi-mcp-jvm-0.7.1.module",
+        "group": "io.github.sadami3066.sora.sdk",
+        "module": "pi-mcp-jvm",
+        "version": "0.7.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../pi-mcp-jvm/0.7.1/pi-mcp-jvm-0.7.1.module",
+        "group": "io.github.sadami3066.sora.sdk",
+        "module": "pi-mcp-jvm",
+        "version": "0.7.1"
+      }
+    }
+  ]
+}
