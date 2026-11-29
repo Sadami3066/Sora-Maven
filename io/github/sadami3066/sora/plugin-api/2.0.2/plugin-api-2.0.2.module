@@ -63,7 +63,7 @@
           "group": "io.github.sadami3066.sora",
           "module": "design",
           "version": {
-            "requires": "1.1.0"
+            "requires": "2.0.2"
           }
         },
         {
@@ -78,11 +78,11 @@
         {
           "name": "plugin-api-2.0.2.aar",
           "url": "plugin-api-2.0.2.aar",
-          "size": 478432,
-          "sha512": "663afe67a29b3b174db02f55640b320114e33417074ca97f8463ac272d91ca7426ebee1b4c6050bc44e185cd669de38cfe4a4cd3cb825e1cb526cb45fb791f95",
-          "sha256": "c87c87d1b1d2789c39946124725faafb721e5bc9408e2b568f09177c30bf73be",
-          "sha1": "3e7728f79e8e0676bd851a707cec34b8494f367a",
-          "md5": "8d01ee563cb0289f40bb3fd3ff7d665d"
+          "size": 478344,
+          "sha512": "f24f7f567e89d2c46a91c397f7aa79b383fc06e84e9fec8887e0365934f71f2a48d14abbce15fffd26a346de3ac58f7f65a1194661e1895fd424c3d6a21ebf52",
+          "sha256": "f1b1c317797dd48b8982ed561e7fcbe0fc2747bf91b92da129d3b9d018fdff5e",
+          "sha1": "5b8b8008d10c18a81e3095ffce87588cf478b697",
+          "md5": "5c9a571be5e598cc341d28803432f001"
         }
       ]
     },
@@ -135,7 +135,7 @@
           "group": "io.github.sadami3066.sora",
           "module": "design",
           "version": {
-            "requires": "1.1.0"
+            "requires": "2.0.2"
           }
         },
         {
@@ -150,11 +150,11 @@
         {
           "name": "plugin-api-2.0.2.aar",
           "url": "plugin-api-2.0.2.aar",
-          "size": 478432,
-          "sha512": "663afe67a29b3b174db02f55640b320114e33417074ca97f8463ac272d91ca7426ebee1b4c6050bc44e185cd669de38cfe4a4cd3cb825e1cb526cb45fb791f95",
-          "sha256": "c87c87d1b1d2789c39946124725faafb721e5bc9408e2b568f09177c30bf73be",
-          "sha1": "3e7728f79e8e0676bd851a707cec34b8494f367a",
-          "md5": "8d01ee563cb0289f40bb3fd3ff7d665d"
+          "size": 478344,
+          "sha512": "f24f7f567e89d2c46a91c397f7aa79b383fc06e84e9fec8887e0365934f71f2a48d14abbce15fffd26a346de3ac58f7f65a1194661e1895fd424c3d6a21ebf52",
+          "sha256": "f1b1c317797dd48b8982ed561e7fcbe0fc2747bf91b92da129d3b9d018fdff5e",
+          "sha1": "5b8b8008d10c18a81e3095ffce87588cf478b697",
+          "md5": "5c9a571be5e598cc341d28803432f001"
         }
       ]
     },
@@ -170,11 +170,11 @@
         {
           "name": "plugin-api-2.0.2-sources.jar",
           "url": "plugin-api-2.0.2-sources.jar",
-          "size": 26983,
-          "sha512": "66d1c99ba0767fd095b79eb3138de0659615984b0da237abbb934aefcf90b612506baae149ab19e2693bc3c3063c15593c41e8c6feecc58ee8e749d4f609df2c",
-          "sha256": "f4ffd196022f927d876ef296f59788affbaf942fe7ec6ca3b24e48225e184e9d",
-          "sha1": "ded221edde04d0bee714046322b363b754d02b88",
-          "md5": "60b5618953f362e802f24cdb264f5731"
+          "size": 26979,
+          "sha512": "7445f2b9035ba192c77f3a093020a0738757e7a20b289878fcad34cf0f4d74d69a825a15f06e739ad8a686ff77f3ec214f091eb669e88b4b4ea74fbed49efdc7",
+          "sha256": "e0d9265284e4ae5c863247a6f06796a21674f1e38942715f279079ee51fb2a50",
+          "sha1": "0dbd41f63f3abb1376dfa5d466668b9c5b3ff7e5",
+          "md5": "1d7c48e7677f21fff6c732d8af986ad3"
         }
       ]
     }

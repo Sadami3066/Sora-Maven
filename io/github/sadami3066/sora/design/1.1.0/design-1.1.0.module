@@ -61,11 +61,11 @@
         {
           "name": "design-1.1.0.aar",
           "url": "design-1.1.0.aar",
-          "size": 2115589,
-          "sha512": "ad7221ec5747048431b960b005eb1a57a48c6c03987a10c36ea12b70eceff2dab5b565c183bf539ed7f0c5d38ab47f116b5782d7420f9b7fb0eb7714ba13fd97",
-          "sha256": "32e6e5cfd02978eb1165bb199baca974c3febdc8b9fd699e801d2e240dd8da71",
-          "sha1": "c1005a5ff4e1c3656ae29c95e6974401f4360b8b",
-          "md5": "946640e2b54a57092b65d4fe8e2ad899"
+          "size": 2115524,
+          "sha512": "95a84ad072bf753911fa9acd83a47bb04384b3d7f071f19e2820122ab882554d45f1b88d7cbfa93a738921c46fad90a86b7e892ec10218d1d2694e12d7ccc6b6",
+          "sha256": "fa33c6820757c31c51ec322e5e7d6735fbe75cb4170a0f6a81f50d2a27cd4e08",
+          "sha1": "e16c00b819b1b30f2e251e104f88040268f3ad0d",
+          "md5": "76bc20d5e64f72c16d627e661673383f"
         }
       ]
     },
@@ -120,11 +120,11 @@
         {
           "name": "design-1.1.0.aar",
           "url": "design-1.1.0.aar",
-          "size": 2115589,
-          "sha512": "ad7221ec5747048431b960b005eb1a57a48c6c03987a10c36ea12b70eceff2dab5b565c183bf539ed7f0c5d38ab47f116b5782d7420f9b7fb0eb7714ba13fd97",
-          "sha256": "32e6e5cfd02978eb1165bb199baca974c3febdc8b9fd699e801d2e240dd8da71",
-          "sha1": "c1005a5ff4e1c3656ae29c95e6974401f4360b8b",
-          "md5": "946640e2b54a57092b65d4fe8e2ad899"
+          "size": 2115524,
+          "sha512": "95a84ad072bf753911fa9acd83a47bb04384b3d7f071f19e2820122ab882554d45f1b88d7cbfa93a738921c46fad90a86b7e892ec10218d1d2694e12d7ccc6b6",
+          "sha256": "fa33c6820757c31c51ec322e5e7d6735fbe75cb4170a0f6a81f50d2a27cd4e08",
+          "sha1": "e16c00b819b1b30f2e251e104f88040268f3ad0d",
+          "md5": "76bc20d5e64f72c16d627e661673383f"
         }
       ]
     },
